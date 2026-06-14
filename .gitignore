@@ -1,0 +1,6 @@
+flaskcal/
+Include/
+Lib/
+Scripts/
+__pycache__/
+.idea/
